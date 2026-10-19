@@ -35,6 +35,7 @@ function Preloader() {
       case '/contact':
         return { title: 'CONTACT US', sub: 'GET IN TOUCH' };
       case '/availability':
+        return { title: 'AVAILABILITY', sub: 'BOOK YOUR STAY' };
       case '/reservation':
         return { title: 'RESERVATIONS', sub: 'BOOK YOUR STAY' };
       case '/deluxe-double':
