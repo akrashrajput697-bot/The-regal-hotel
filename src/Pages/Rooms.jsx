@@ -18,13 +18,12 @@ function Rooms() {
       per: 'PER NIGHT',
       specs: 'Up to 2 guests • One king bed',
       images: [
-        'https://www.hotelcrowncp.com/assets/images/rooms/deluxe%20double/1.webp',
-        'https://www.hotelcrowncp.com/assets/images/rooms/deluxe%20double/2.webp',
-        'https://www.hotelcrowncp.com/assets/images/rooms/deluxe%20double/3.webp',
-        'https://www.hotelcrowncp.com/assets/images/rooms/deluxe%20double/4.webp',
-        'https://www.hotelcrowncp.com/assets/images/rooms/deluxe%20double/5.webp',
-        'https://www.hotelcrowncp.com/assets/images/rooms/deluxe%20double/6.webp',
-        'https://www.hotelcrowncp.com/assets/images/rooms/deluxe%20double/7.webp'
+        import.meta.env.BASE_URL + 'deluxe-double.webp',
+        import.meta.env.BASE_URL + 'delux double 2 (1).webp',
+        import.meta.env.BASE_URL + 'delux double -3.webp',
+        import.meta.env.BASE_URL + 'deluxe-double-4.webp',
+        import.meta.env.BASE_URL + 'deluxe-double-5.webp',
+        import.meta.env.BASE_URL + 'deluxe-double-6.webp'
       ],
       path: '/deluxe-double'
     },
@@ -37,9 +36,9 @@ function Rooms() {
       per: 'PER NIGHT',
       specs: 'Up to 2 guests • One king bed',
       images: [
-        'https://www.hotelcrowncp.com/assets/images/rooms/deluxe%20twin/1.webp',
-        'https://www.hotelcrowncp.com/assets/images/rooms/deluxe%20twin/2.webp',
-        'https://www.hotelcrowncp.com/assets/images/rooms/deluxe%20twin/3.webp'
+        import.meta.env.BASE_URL + 'deluxe-twin-1.webp',
+        import.meta.env.BASE_URL + 'deluxe-twin-2.webp',
+        import.meta.env.BASE_URL + 'deluxe-twin-3.webp'
       ],
       path: '/deluxe-twin'
     },
@@ -52,8 +51,8 @@ function Rooms() {
       per: 'PER NIGHT',
       specs: 'Up to 4 guests • Two king beds',
       images: [
-        'https://www.hotelcrowncp.com/assets/images/rooms/Executive%20grace%20twin/1.webp',
-        'https://www.hotelcrowncp.com/assets/images/rooms/Executive%20grace%20twin/2.webp'
+         import.meta.env.BASE_URL + 'executive-twin.webp',
+          import.meta.env.BASE_URL + 'executive-twin-2.webp',
       ],
       path: '/executive-twin'
     },
@@ -66,10 +65,10 @@ function Rooms() {
       per: 'PER NIGHT',
       specs: 'Up to 5 guests • Multi-room suite',
       images: [
-        'https://api.envoyhotel.com/uploads/1779192683149-Premier_Suite_Room_(2).jpg',
-        'https://api.envoyhotel.com/uploads/1779192711035-Premier_Suite_Room_(3).jpg',
-        'https://api.envoyhotel.com/uploads/1779192711041-Premier_Suite_Room_(4).jpg',
-        'https://api.envoyhotel.com/uploads/1779192711048-Premier_Suite_Room_(5).jpg'
+         import.meta.env.BASE_URL + 'premier-suite.webp',
+         import.meta.env.BASE_URL + 'Premier-suites-2.webp',
+         import.meta.env.BASE_URL + 'Premier-Suite-3.webp',
+         import.meta.env.BASE_URL + 'Premier-Suite-5.webp',
       ],
       path: '/premier-suite'
     },
@@ -82,11 +81,11 @@ function Rooms() {
       per: 'PER NIGHT',
       specs: 'Up to 2 guests • One king bed',
       images: [
-        'https://api.envoyhotel.com/uploads/1779192349166-Executive_King_Room_(3).jpg',
-        'https://api.envoyhotel.com/uploads/1779192427027-Executive_King_Room_(2).jpg',
-        'https://api.envoyhotel.com/uploads/1779192427032-Executive_King_Room_(4).jpg',
-        'https://api.envoyhotel.com/uploads/1779192427037-Executive_King_Room_(5).jpg',
-        'https://api.envoyhotel.com/uploads/1779192427047-Executive_King_Room.jpg'
+       import.meta.env.BASE_URL + 'executive-king.jpg',
+       import.meta.env.BASE_URL + 'Executive-King-2.webp',
+       import.meta.env.BASE_URL + 'Executive-King-3.webp',
+       import.meta.env.BASE_URL + 'Executive-King-4.webp',
+       import.meta.env.BASE_URL + 'ExecutiveKing-5.webp',
       ],
       path: '/executive-king'
     },
@@ -99,11 +98,12 @@ function Rooms() {
       per: 'PER NIGHT',
       specs: 'Up to 3 guests • One king bed',
       images: [
-        'https://api.envoyhotel.com/uploads/1779192228389-Deluxe_Family_Room_(5).jpg',
-        'https://api.envoyhotel.com/uploads/1779192293751-Deluxe_Family_Room_(2).jpg',
-        'https://api.envoyhotel.com/uploads/1779192293757-Deluxe_Family_Room_(3).jpg',
-        'https://api.envoyhotel.com/uploads/1779192293761-Deluxe_Family_Room_(5).jpg',
-        'https://api.envoyhotel.com/uploads/1779192293772-Deluxe_Family_Room.jpg'
+               import.meta.env.BASE_URL + 'deluxe-family.Webp',
+               import.meta.env.BASE_URL + 'Deluxe-Family-2.webp',
+               import.meta.env.BASE_URL + 'Deluxe-Family-3.webp',
+               import.meta.env.BASE_URL + 'Deluxe-Family-4.webp',
+               import.meta.env.BASE_URL + 'Deluxe-Family-5.webp',
+
       ],
       path: '/deluxe-family'
     }
