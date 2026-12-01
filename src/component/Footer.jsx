@@ -177,7 +177,7 @@ function Footer() {
             <h5>Navigation</h5>
             <ul>
               <li><a href="#home">Home</a></li>
-              <li><a href="#about">About Us</a></li>
+              <li><a href="#About">About Us</a></li>
               <li><a href="#rooms">Rooms &amp; Suites</a></li>
               <li><a href="#amenities">Facilities</a></li>
             </ul>
